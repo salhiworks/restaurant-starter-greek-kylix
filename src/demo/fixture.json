@@ -1,0 +1,2437 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 32,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 30,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 24,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 3,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+        "name": "Souvlaki & gyro",
+        "items": [
+          {
+            "id": "853cc7c1-8557-46d9-bbfa-43243b2f057f",
+            "name": "Pork souvlaki",
+            "image": "photos/pork-souvlaki.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a",
+              "3f850dc6-17de-4f64-ac8b-c1d6b15d41e0",
+              "fba1067a-f656-4a9f-935e-69b80f7bbd28"
+            ],
+            "variants": [
+              {
+                "id": "b944371d-4f8f-438c-84d5-2bd3ec90aac6",
+                "name": "In a pita",
+                "price": 1250,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7a933d19-88d6-4dd0-be3f-93fc7b6b6420",
+                "name": "On a plate",
+                "price": 1950,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.307Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Pork neck, oregano, lemon. The plate is two skewers with pita.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2a90d228-e4fc-4d00-a150-cf6d58e9fbc3",
+            "name": "Chicken souvlaki",
+            "image": "photos/chicken-souvlaki.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a",
+              "3f850dc6-17de-4f64-ac8b-c1d6b15d41e0",
+              "fba1067a-f656-4a9f-935e-69b80f7bbd28"
+            ],
+            "variants": [
+              {
+                "id": "3f00b863-02eb-4bea-b57d-124746d82629",
+                "name": "In a pita",
+                "price": 1250,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7af8706f-7032-4939-8bf3-8b441581ac80",
+                "name": "On a plate",
+                "price": 1950,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.334Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Thigh, a night in yogurt and lemon. The plate is two skewers with pita.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "617f64c9-c011-457a-b916-d726a8c45e17",
+            "name": "Pork gyro",
+            "image": "photos/pork-gyro.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a",
+              "3f850dc6-17de-4f64-ac8b-c1d6b15d41e0",
+              "fba1067a-f656-4a9f-935e-69b80f7bbd28"
+            ],
+            "variants": [
+              {
+                "id": "44ee83e9-b8fb-4a46-ae09-07ed87e5ffc6",
+                "name": "In a pita",
+                "price": 1300,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "83f580a6-5738-4471-9b3b-b955b0dce633",
+                "name": "On a plate",
+                "price": 2050,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.344Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Stacked here, shaved off the spit where it is crisp.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ca949bd-1f04-4c08-967b-ba2350df9972",
+            "name": "Talagani and peppers",
+            "image": "photos/talagani.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a",
+              "3f850dc6-17de-4f64-ac8b-c1d6b15d41e0",
+              "fba1067a-f656-4a9f-935e-69b80f7bbd28"
+            ],
+            "variants": [
+              {
+                "id": "4b6ff998-d8e4-45bb-b9e6-84b425931dec",
+                "name": "In a pita",
+                "price": 1200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8342b96b-8844-4d46-b3be-1c7431c6e45e",
+                "name": "On a plate",
+                "price": 1800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.358Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Grilled sheep’s cheese, sweet peppers, honey and thyme.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f575a8a1-afdc-4e38-a4c4-7e7a84f3cc03",
+            "name": "Lamb chops",
+            "image": "photos/lamb-chops.jpg",
+            "price": 3200,
+            "visible": true,
+            "groupIds": [
+              "512af01f-3f4b-4a84-b36b-1490b5f15115"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.373Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Five thin ones. Pick them up.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "18d6faa8-cb42-4676-a0dd-c62a329ff071",
+            "name": "Mixed grill",
+            "image": "photos/mixed-grill.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "25b8da08-7b28-485d-9463-ff6f4ba60760"
+            ],
+            "variants": [
+              {
+                "id": "c5ec830c-42e6-447a-9e16-6086e5dd755a",
+                "name": "For two",
+                "price": 5200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "bfa06b92-4c26-4d2c-a70b-6bc53c85987c",
+                "name": "For four",
+                "price": 9800,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.381Z",
+            "categoryId": "8bb27493-9f64-4cd6-a1ae-c5337212b513",
+            "description": "Pork and chicken souvlaki, lamb chops, sausage, pita, tzatziki.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.230Z",
+        "description": "Over charcoal, turned by hand."
+      },
+      {
+        "id": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+        "name": "Spreads",
+        "items": [
+          {
+            "id": "53ee9658-e43a-4eb9-847c-bf5d930b9d25",
+            "name": "Tzatziki",
+            "image": "photos/tzatziki.jpg",
+            "price": 950,
+            "visible": true,
+            "groupIds": [
+              "f4375fbd-42fd-4e85-9f04-dfa2147b39a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.389Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "Strained yogurt, cucumber, a lot of garlic.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "50ec2113-0a45-4a14-adfe-ea509ab6e03b",
+            "name": "Tirokafteri",
+            "image": "photos/tirokafteri.jpg",
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "f4375fbd-42fd-4e85-9f04-dfa2147b39a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.395Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "Feta whipped with roasted hot peppers.",
+            "dietaryTags": [
+              "vegetarian",
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0dbb2a2c-30dd-4ce2-a2f1-800323430f8e",
+            "name": "Melitzanosalata",
+            "image": "photos/melitzanosalata.jpg",
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "f4375fbd-42fd-4e85-9f04-dfa2147b39a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.402Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "Eggplant burned black, peeled, chopped by hand.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8f149fa0-1313-46b0-84a7-fb506b98d12b",
+            "name": "Taramosalata",
+            "image": "photos/taramosalata.jpg",
+            "price": 1150,
+            "visible": true,
+            "groupIds": [
+              "f4375fbd-42fd-4e85-9f04-dfa2147b39a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.409Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "Cured cod roe, bread, lemon. It should not be pink.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "916a1520-bad0-42ab-b987-7bcc98bfd4b5",
+            "name": "Fava",
+            "image": "photos/fava.jpg",
+            "price": 1000,
+            "visible": true,
+            "groupIds": [
+              "f4375fbd-42fd-4e85-9f04-dfa2147b39a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.415Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "Yellow split peas, capers, raw onion.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "77141a02-14c9-4ce0-a13e-43db7338a0da",
+            "name": "All five spreads",
+            "image": "photos/spreads.jpg",
+            "price": 2900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.422Z",
+            "categoryId": "d968f2c4-dbd0-43cc-92f9-bc2000adee06",
+            "description": "A bowl of each and four pitas.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.245Z",
+        "description": "With warm pita, or vegetables to dip."
+      },
+      {
+        "id": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+        "name": "Meze",
+        "items": [
+          {
+            "id": "2aab2b81-52ef-49ea-b058-97f2a60cffd6",
+            "name": "Grilled octopus",
+            "image": "photos/octopus.jpg",
+            "price": 2200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sulphites",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.427Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Hung, simmered, then charred. On fava, with oil and red wine vinegar.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "84298961-6b98-4f6b-a43f-60d38e465ea0",
+            "name": "Saganaki",
+            "image": "photos/saganaki.jpg",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.433Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Kefalograviera fried to a hard gold crust. Squeeze the lemon.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "71f88b95-5f87-4389-b968-9821477c9591",
+            "name": "Shrimp saganaki",
+            "image": "photos/shrimp-saganaki.jpg",
+            "price": 1900,
+            "visible": true,
+            "groupIds": [
+              "94a45a42-ff73-48ed-99b9-ecc4e26d9fa3"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.439Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Head-on shrimp in tomato, chili and melting feta.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6b34edab-e35b-4b62-acee-5e7e38d7c508",
+            "name": "Dolmades",
+            "image": "photos/dolmades.jpg",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.445Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Vine leaves, rice, dill, mint. Cold, with lemon.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c077cd45-c490-44b4-b38c-7d3ea23dac30",
+            "name": "Keftedes",
+            "image": "photos/keftedes.jpg",
+            "price": 1400,
+            "visible": true,
+            "groupIds": [
+              "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.451Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Beef and pork meatballs, mint, a crisp outside.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4c38afa4-9f44-469f-b7c7-bdcf2ba696d6",
+            "name": "Gigantes",
+            "image": "photos/gigantes.jpg",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [
+              "94a45a42-ff73-48ed-99b9-ecc4e26d9fa3"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.457Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Giant beans baked slowly in tomato and celery.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e5535f49-40a4-4976-bc3d-11c7d6a9c6f8",
+            "name": "Spanakopita",
+            "image": "photos/spanakopita.jpg",
+            "price": 1250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.463Z",
+            "categoryId": "12e6e67f-2077-4ade-b5bb-74ab33170044",
+            "description": "Spinach, leek, feta, hand-pulled pastry.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.251Z",
+        "description": "Small plates. Two each is about right."
+      },
+      {
+        "id": "74ebcdde-d5da-4af8-9ce3-31e74d724936",
+        "name": "Salads",
+        "items": [
+          {
+            "id": "8e8e500d-daaa-416b-8be7-a0f0ec919866",
+            "name": "Horiatiki",
+            "image": "photos/horiatiki.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "4ac2753f-e91b-41f4-9f6a-41ff3b9aa00f"
+            ],
+            "variants": [
+              {
+                "id": "1ab61df4-0b0a-484e-89f8-162be6407793",
+                "name": "For one",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "3a1a34ad-21bf-4e55-b338-40881ce20722",
+                "name": "For the table",
+                "price": 2300,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.469Z",
+            "categoryId": "74ebcdde-d5da-4af8-9ce3-31e74d724936",
+            "description": "Tomato, cucumber, pepper, onion, olives, a slab of feta. No lettuce.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "93ff1695-64bb-4b43-96e6-b86e48fb053e",
+            "name": "Maroulosalata",
+            "image": "photos/maroulosalata.jpg",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [
+              "4ac2753f-e91b-41f4-9f6a-41ff3b9aa00f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.476Z",
+            "categoryId": "74ebcdde-d5da-4af8-9ce3-31e74d724936",
+            "description": "Here is the lettuce. Romaine, scallion, dill, lemon.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1466f700-86db-4398-acb0-62cf981ded71",
+            "name": "Dakos",
+            "image": "photos/dakos.jpg",
+            "price": 1400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.482Z",
+            "categoryId": "74ebcdde-d5da-4af8-9ce3-31e74d724936",
+            "description": "Barley rusk, grated tomato, soft mizithra, capers, an olive.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.257Z",
+        "description": "Oil, lemon, and very little else."
+      },
+      {
+        "id": "2745dcf5-2590-4d89-870f-cf7ea997a7a2",
+        "name": "From the oven",
+        "items": [
+          {
+            "id": "6f7c66ea-040f-4cf7-a43a-655e20869883",
+            "name": "Moussaka",
+            "image": "photos/moussaka.jpg",
+            "price": 2200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.488Z",
+            "categoryId": "2745dcf5-2590-4d89-870f-cf7ea997a7a2",
+            "description": "Eggplant, potato, beef and cinnamon, two inches of béchamel.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0d9fe758-ef7b-44c1-95d7-c91abef9a22b",
+            "name": "Pastitsio",
+            "image": "photos/pastitsio.jpg",
+            "price": 2000,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.495Z",
+            "categoryId": "2745dcf5-2590-4d89-870f-cf7ea997a7a2",
+            "description": "Long pasta tubes, beef, béchamel. The corner piece if you ask.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0544b39d-b2fc-4e07-9e05-e0830b1e4357",
+            "name": "Lamb kleftiko",
+            "image": "photos/kleftiko.jpg",
+            "price": 2900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sulphites",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.502Z",
+            "categoryId": "2745dcf5-2590-4d89-870f-cf7ea997a7a2",
+            "description": "Shoulder and potatoes, five hours sealed in paper.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1dfc14b5-70e2-455b-add3-13cea7bea764",
+            "name": "Gemista",
+            "image": "photos/gemista.jpg",
+            "price": 1850,
+            "visible": true,
+            "groupIds": [
+              "94a45a42-ff73-48ed-99b9-ecc4e26d9fa3"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.509Z",
+            "categoryId": "2745dcf5-2590-4d89-870f-cf7ea997a7a2",
+            "description": "Tomatoes and a pepper stuffed with rice and herbs, potatoes in the pan.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.266Z",
+        "description": "Baked in the morning, better by dinner."
+      },
+      {
+        "id": "a348f862-f3c7-4acf-b945-a542aa15986b",
+        "name": "Fish off the grill",
+        "items": [
+          {
+            "id": "86f72f49-393f-4655-9a37-5209e06a077e",
+            "name": "Whole branzino",
+            "image": "photos/branzino.jpg",
+            "price": 3400,
+            "visible": true,
+            "groupIds": [
+              "512af01f-3f4b-4a84-b36b-1490b5f15115"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.515Z",
+            "categoryId": "a348f862-f3c7-4acf-b945-a542aa15986b",
+            "description": "On the bone, charred skin, lemon and oil.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "01b6fc36-7b13-41e3-a049-a1c9f5418c22",
+            "name": "Swordfish souvlaki",
+            "image": "photos/swordfish.jpg",
+            "price": 2700,
+            "visible": true,
+            "groupIds": [
+              "512af01f-3f4b-4a84-b36b-1490b5f15115"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.522Z",
+            "categoryId": "a348f862-f3c7-4acf-b945-a542aa15986b",
+            "description": "Big cubes, green pepper, onion, lemon.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e54961f7-991a-471f-8d50-be7db31a250d",
+            "name": "Sardines",
+            "image": "photos/sardines.jpg",
+            "price": 1900,
+            "visible": true,
+            "groupIds": [
+              "512af01f-3f4b-4a84-b36b-1490b5f15115"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T13:22:03.714Z",
+            "categoryId": "a348f862-f3c7-4acf-b945-a542aa15986b",
+            "description": "Whole, coarse salt, lemon. When the boat has them.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.276Z",
+        "description": "Lemon, oil, oregano."
+      },
+      {
+        "id": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "0eb36d51-6a4b-4f00-8fea-66393843ed05",
+            "name": "Lemon potatoes",
+            "image": "photos/lemon-potatoes.jpg",
+            "price": 900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.534Z",
+            "categoryId": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+            "description": "Roasted in lemon and oil until the edges catch.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d9bfbceb-7250-4a8a-af95-ac89ee70c80e",
+            "name": "Fries with oregano",
+            "image": null,
+            "price": 700,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.540Z",
+            "categoryId": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+            "description": "Hand-cut, sea salt.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a4c94d20-0748-4f9c-b921-d2276d442a94",
+            "name": "Horta",
+            "image": null,
+            "price": 850,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.546Z",
+            "categoryId": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+            "description": "Bitter greens, boiled soft, oil and lemon.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "82233630-8f69-41da-bdee-06900a4e9da9",
+            "name": "Feta, oil, oregano",
+            "image": null,
+            "price": 900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.551Z",
+            "categoryId": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+            "description": "A slab.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c7a6628b-13b3-4ebf-8162-cb67d0d744da",
+            "name": "Two warm pitas",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.556Z",
+            "categoryId": "bfcb35e3-ded6-4295-b6d7-8839ff716379",
+            "description": "Off the grill, brushed with oil.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.287Z",
+        "description": ""
+      },
+      {
+        "id": "3cb7d5db-18f4-490d-b0a9-c7a51e6177c0",
+        "name": "Sweets",
+        "items": [
+          {
+            "id": "4be419e8-0d4b-4837-a3d8-d88dd60946fa",
+            "name": "Loukoumades",
+            "image": "photos/loukoumades.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9ce4db80-4889-4f78-9487-b28f56a6457e",
+              "a366ad96-c756-4728-aae4-daefdb74ba7f"
+            ],
+            "variants": [
+              {
+                "id": "c101595a-74a8-485a-b8fd-c50e8641a24b",
+                "name": "Eight",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8855c1fd-e62b-4002-b546-92edaa418747",
+                "name": "Sixteen",
+                "price": 1600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.562Z",
+            "categoryId": "3cb7d5db-18f4-490d-b0a9-c7a51e6177c0",
+            "description": "Fried dough, hot honey. They do not wait.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7b1dda5d-22e2-4531-b626-600363381805",
+            "name": "Baklava",
+            "image": "photos/baklava.jpg",
+            "price": 850,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.568Z",
+            "categoryId": "3cb7d5db-18f4-490d-b0a9-c7a51e6177c0",
+            "description": "Walnuts, butter, forty sheets.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "acbac512-7d6f-47c8-9d6e-6f770567ad9b",
+            "name": "Galaktoboureko",
+            "image": "photos/galaktoboureko.jpg",
+            "price": 900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.574Z",
+            "categoryId": "3cb7d5db-18f4-490d-b0a9-c7a51e6177c0",
+            "description": "Semolina custard in crisp pastry, lemon syrup.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9b4fb431-3937-4aea-b0c2-00aa734e5183",
+            "name": "Yogurt and honey",
+            "image": "photos/yogurt.jpg",
+            "price": 900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.580Z",
+            "categoryId": "3cb7d5db-18f4-490d-b0a9-c7a51e6177c0",
+            "description": "Strained yogurt, thyme honey, walnuts.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.293Z",
+        "description": "Honey, mostly."
+      },
+      {
+        "id": "42389132-af09-44ef-8f28-a7b2bf817287",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "5837c85f-ae88-4c8a-8ff7-03b9c41b2e33",
+            "name": "Freddo espresso",
+            "image": null,
+            "price": 550,
+            "visible": true,
+            "groupIds": [
+              "c3595901-aa48-4a87-9efb-a61fab35aefb"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.585Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "Two shots, shaken over ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6effb2e2-6686-4e69-a213-f41a5be42ea7",
+            "name": "Freddo cappuccino",
+            "image": null,
+            "price": 625,
+            "visible": true,
+            "groupIds": [
+              "c3595901-aa48-4a87-9efb-a61fab35aefb",
+              "9c343be3-35e0-4c83-a9f6-b53f3ca8418e"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.590Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "The same, under cold foam.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6a14e10d-4004-4605-b603-408fd8f5654f",
+            "name": "Frappé",
+            "image": null,
+            "price": 500,
+            "visible": true,
+            "groupIds": [
+              "c3595901-aa48-4a87-9efb-a61fab35aefb",
+              "c661eb9f-8628-46ad-b830-13b584d5cde3"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.596Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "Instant coffee, beaten to foam. Proudly.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3e435f2c-505c-4442-9a12-97522eb98a86",
+            "name": "Sour cherry",
+            "image": null,
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.603Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "Cherry syrup, cold water, ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a169fc9d-0092-4572-a706-f12d32db0eae",
+            "name": "Lemonade with mint",
+            "image": null,
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.623Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "Squeezed when you order.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6ac1d7f2-4647-4f3b-9133-634b4ff1c552",
+            "name": "Mountain tea",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T13:22:03.631Z",
+            "categoryId": "42389132-af09-44ef-8f28-a7b2bf817287",
+            "description": "Hot, with thyme honey beside it.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T13:22:03.299Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 18,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 4,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 2,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "4ac2753f-e91b-41f4-9f6a-41ff3b9aa00f",
+        "max": 2,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "4e3799ac-510f-4873-b78a-7d7b3c8b47a9",
+            "name": "Grilled chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 700,
+            "availableAgainAt": null
+          },
+          {
+            "id": "51a88791-e9df-44c4-bde8-a5c72729f0da",
+            "name": "Grilled octopus",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4d6dc6bd-7f4d-4b8b-9604-f9e07872f779",
+            "name": "More feta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "67bf72e0-a5a1-4260-8199-fb579ec09f7a",
+            "name": "Barley rusk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.138Z",
+        "description": ""
+      },
+      {
+        "id": "a366ad96-c756-4728-aae4-daefdb74ba7f",
+        "max": 1,
+        "min": 0,
+        "name": "And",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "fd3a26d6-c089-41c6-b637-1169daa8a5d6",
+            "name": "Thick yogurt beside them",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.164Z",
+        "description": ""
+      },
+      {
+        "id": "512af01f-3f4b-4a84-b36b-1490b5f15115",
+        "max": 1,
+        "min": 1,
+        "name": "Beside it",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "9eb7992d-5a9e-4a76-826d-32aceb34962a",
+            "name": "Lemon potatoes",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "171537b3-7ae0-4e6a-aec8-0b4109b666b7",
+            "name": "Fries with oregano",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e9670a27-52ed-4d05-b539-104fbabc085c",
+            "name": "Horta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3276f8cd-1d1a-4fdc-abc5-5c569e80a285",
+            "name": "Small horiatiki",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.121Z",
+        "description": ""
+      },
+      {
+        "id": "25b8da08-7b28-485d-9463-ff6f4ba60760",
+        "max": 2,
+        "min": 2,
+        "name": "Beside it, choose two",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4e97c722-4691-4826-82fd-8d294311f102",
+            "name": "Lemon potatoes",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3ff828ca-3b63-4940-8c52-d2a210098756",
+            "name": "Fries with oregano",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "13df9f3c-980b-4521-811c-68bf3d1e4b3a",
+            "name": "Horta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2699a559-c9d0-4188-8405-d58a1e04b32b",
+            "name": "Small horiatiki",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.131Z",
+        "description": ""
+      },
+      {
+        "id": "fba1067a-f656-4a9f-935e-69b80f7bbd28",
+        "max": 4,
+        "min": 0,
+        "name": "Extra",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "c17480a6-dde8-4538-a1c3-3fed9183a028",
+            "name": "One more skewer or portion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 550,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e2631dad-8521-47f2-8a6c-2fa80d5badee",
+            "name": "Feta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "40a303d1-f135-4bc1-9d93-ed5f3643191d",
+            "name": "Another pita",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8202ed5e-3f3d-4055-b6d9-538e57233563",
+            "name": "Pickled peppers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.114Z",
+        "description": ""
+      },
+      {
+        "id": "9c343be3-35e0-4c83-a9f6-b53f3ca8418e",
+        "max": 1,
+        "min": 1,
+        "name": "Foam",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "10aa883d-fab7-4e1d-8bfa-660ea6683a6f",
+            "name": "Cold milk foam",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c300c9a6-fc40-4562-a9d8-bd381d30c935",
+            "name": "Oat foam",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.221Z",
+        "description": ""
+      },
+      {
+        "id": "3f850dc6-17de-4f64-ac8b-c1d6b15d41e0",
+        "max": 3,
+        "min": 0,
+        "name": "In with it",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "192c35d4-8a12-4340-aab2-18cae0b1e74e",
+            "name": "Tomato",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ac4fe19d-d44d-42d0-9250-099f64a6570d",
+            "name": "Red onion and parsley",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4a143a3d-03d2-4072-bdb1-4e90de82c95f",
+            "name": "Fries, in with it",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.108Z",
+        "description": ""
+      },
+      {
+        "id": "c661eb9f-8628-46ad-b830-13b584d5cde3",
+        "max": 1,
+        "min": 0,
+        "name": "Milk",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "cbf57cdd-da69-46c1-a6e6-9a1c8b8eaf3c",
+            "name": "A little milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.211Z",
+        "description": ""
+      },
+      {
+        "id": "94a45a42-ff73-48ed-99b9-ecc4e26d9fa3",
+        "max": 2,
+        "min": 0,
+        "name": "On the side",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "8b3f818e-3756-4c8f-b670-e95fb33e10f0",
+            "name": "Feta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8931c0af-569e-488b-89d0-4b0d2911f2ac",
+            "name": "Another pita",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.146Z",
+        "description": ""
+      },
+      {
+        "id": "9ce4db80-4889-4f78-9487-b28f56a6457e",
+        "max": 1,
+        "min": 1,
+        "name": "Over them",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "acd86c23-1495-405b-99c6-67892d1328fc",
+            "name": "Honey and walnuts",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7e356903-4e53-4445-b978-1c573da0b381",
+            "name": "Honey and sesame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "26213302-c57f-4ef1-bc78-0347cf341aa8",
+            "name": "Honey and cinnamon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.159Z",
+        "description": ""
+      },
+      {
+        "id": "a69dc6c6-39dd-40f6-bf42-e7ac99d17f8a",
+        "max": 1,
+        "min": 1,
+        "name": "Sauce",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "a348e77c-9b1c-4965-8871-5882325f28ee",
+            "name": "Tzatziki",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9cef8cc0-a6ec-4181-b0b3-6573cf6c0980",
+            "name": "Tirokafteri",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4cee7c6c-9944-42fa-b742-2a1e23e74fc8",
+            "name": "Mustard and yogurt",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "459cde17-dc0f-48e0-b826-12f0dddef672",
+            "name": "Lemon and oil",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "515d62ac-072c-4252-9c2d-6f83d04035ed",
+            "name": "No sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.099Z",
+        "description": ""
+      },
+      {
+        "id": "c3595901-aa48-4a87-9efb-a61fab35aefb",
+        "max": 1,
+        "min": 1,
+        "name": "Sugar",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "22776992-43d1-441b-8d25-ff0f7482db18",
+            "name": "None",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7872d588-6d7c-42b0-9d61-c2b6fe7a11f0",
+            "name": "Medium",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "926f2664-8928-4180-8f68-a3bbc26fd60b",
+            "name": "Sweet",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.193Z",
+        "description": ""
+      },
+      {
+        "id": "f4375fbd-42fd-4e85-9f04-dfa2147b39a2",
+        "max": 1,
+        "min": 1,
+        "name": "To dip",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "c98cd5dc-93ae-4eaa-a10b-e98362247b1a",
+            "name": "Warm pita",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "88805c5d-bcd0-4930-af9e-581afffe7ede",
+            "name": "Cucumber, pepper and radish",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.086Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Kylix",
+    "phone": "+14105550147",
+    "email": "hello@kylix.example",
+    "addressLine1": "512 South Halvard Street",
+    "addressLine2": null,
+    "locality": "Baltimore",
+    "region": "MD",
+    "postcode": "21224",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 60000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 25,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 50,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "12:00",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "12:00",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "12:00",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "12:00",
+          "closes": "23:00",
+          "weekday": 5
+        },
+        {
+          "opens": "12:00",
+          "closes": "23:00",
+          "weekday": 6
+        },
+        {
+          "opens": "12:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "8b07f4cf-5356-41b0-9308-df2507f113bf",
+        "fee": 299,
+        "name": "Greektown & Highlandtown",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": 6000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T13:22:03.043Z"
+      },
+      {
+        "id": "e7a0ff4f-70dd-4510-9c04-83097df1d61a",
+        "fee": 399,
+        "name": "Canton & Fells Point",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "21231"
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.052Z"
+      },
+      {
+        "id": "59e04972-2f71-440b-83ed-480079557ca9",
+        "fee": 599,
+        "name": "Federal Hill & Locust Point",
+        "active": true,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "21230"
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.059Z"
+      },
+      {
+        "id": "3f6db36c-410c-4c88-81a1-83b6c2c22a3e",
+        "fee": 799,
+        "name": "Hampden",
+        "active": false,
+        "minimum": 5000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "21211"
+          }
+        ],
+        "updatedAt": "2026-12-22T13:22:03.065Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "photos/fig-cook.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-cook-red.png": [
+    900
+  ],
+  "photos/fig-goat.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-goat-red.png": [
+    900
+  ],
+  "photos/fig-octopus.png": [
+    500,
+    900,
+    1334
+  ],
+  "photos/fig-octopus-red.png": [
+    900
+  ],
+  "photos/fig-bread.png": [
+    500,
+    686
+  ],
+  "photos/fig-bread-red.png": [
+    686
+  ],
+  "photos/fig-boy.png": [
+    500,
+    900
+  ],
+  "photos/fig-boy-red.png": [
+    900
+  ],
+  "photos/fig-fish.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-fish-red.png": [
+    900
+  ],
+  "photos/fig-oven.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-oven-red.png": [
+    900
+  ],
+  "photos/fig-scribe.png": [
+    500,
+    900
+  ],
+  "photos/fig-scribe-red.png": [
+    900
+  ],
+  "photos/fig-parcel.png": [
+    500,
+    892
+  ],
+  "photos/fig-parcel-red.png": [
+    892
+  ],
+  "photos/fig-oil.png": [
+    500,
+    900,
+    1022
+  ],
+  "photos/fig-oil-red.png": [
+    900
+  ],
+  "photos/fig-dough.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-dough-red.png": [
+    900
+  ],
+  "photos/fig-rider.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-rider-red.png": [
+    900
+  ],
+  "photos/fig-diner.png": [
+    500,
+    900,
+    1400
+  ],
+  "photos/fig-diner-red.png": [
+    900
+  ],
+  "photos/noon.jpg": [
+    800,
+    1200,
+    1800,
+    2688
+  ],
+  "photos/noon-tall.jpg": [
+    480,
+    860,
+    1290,
+    1744
+  ],
+  "photos/table.jpg": [
+    800,
+    1200,
+    1800,
+    2688
+  ],
+  "photos/spreads.jpg": [
+    480,
+    960,
+    1440,
+    1960
+  ],
+  "photos/cup.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/room.jpg": [
+    480,
+    960,
+    1600,
+    2688
+  ],
+  "photos/pork-souvlaki.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/pork-gyro.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/mixed-grill.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/octopus.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/horiatiki.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/moussaka.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/branzino.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/lamb-chops.jpg": [
+    480,
+    960,
+    1440,
+    2336
+  ],
+  "photos/chicken-souvlaki.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/talagani.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/saganaki.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/shrimp-saganaki.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/gigantes.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/dolmades.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/keftedes.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/spanakopita.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/pastitsio.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/maroulosalata.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/dakos.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/kleftiko.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/gemista.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/swordfish.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/sardines.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/lemon-potatoes.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/galaktoboureko.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/loukoumades.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/baklava.jpg": [
+    480,
+    960,
+    1344
+  ],
+  "photos/tzatziki.jpg": [
+    480,
+    896
+  ],
+  "photos/tirokafteri.jpg": [
+    480,
+    896
+  ],
+  "photos/melitzanosalata.jpg": [
+    480,
+    896
+  ],
+  "photos/taramosalata.jpg": [
+    480,
+    896
+  ],
+  "photos/fava.jpg": [
+    480,
+    896
+  ],
+  "photos/yogurt.jpg": [
+    480,
+    896
+  ],
+  "photos/share.jpg": [
+    600
+  ]
+}

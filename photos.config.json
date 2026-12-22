@@ -1,0 +1,918 @@
+{
+ "note": "Crops for scripts/process-photos.mjs in the starter collection. A downloaded starter does not need this file.",
+ "photos": [
+  {
+   "name": "fig-cook",
+   "master": "generated/fig-cook",
+   "ratio": "1565:1421",
+   "width": 1564,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bearded cook turning skewers over a long charcoal grill, painted in black on clay"
+  },
+  {
+   "name": "fig-cook-red",
+   "master": "generated/fig-cook-red",
+   "ratio": "1565:1421",
+   "width": 1564,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bearded cook turning skewers over a long charcoal grill, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-goat",
+   "master": "generated/fig-goat",
+   "ratio": "1827:1156",
+   "width": 1826,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A goat stretching its neck toward a bowl of salad, painted in black on clay"
+  },
+  {
+   "name": "fig-goat-red",
+   "master": "generated/fig-goat-red",
+   "ratio": "1827:1156",
+   "width": 1826,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A goat stretching its neck toward a bowl of salad, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-octopus",
+   "master": "generated/fig-octopus",
+   "ratio": "1335:1527",
+   "width": 1334,
+   "widths": [
+    500,
+    900,
+    1334
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A fisherman swinging an octopus over his head, painted in black on clay"
+  },
+  {
+   "name": "fig-octopus-red",
+   "master": "generated/fig-octopus-red",
+   "ratio": "1335:1527",
+   "width": 1334,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A fisherman swinging an octopus over his head, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-bread",
+   "master": "generated/fig-bread",
+   "ratio": "687:1481",
+   "width": 686,
+   "widths": [
+    500,
+    686
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman carrying a tall stack of flat breads on her head, painted in black and cream on clay"
+  },
+  {
+   "name": "fig-bread-red",
+   "master": "generated/fig-bread-red",
+   "ratio": "687:1481",
+   "width": 686,
+   "widths": [
+    686
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman carrying a tall stack of flat breads on her head, painted in black and cream on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-boy",
+   "master": "generated/fig-boy",
+   "ratio": "985:1000",
+   "width": 984,
+   "widths": [
+    500,
+    900
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A boy running with an armful of skewers, painted in black on clay"
+  },
+  {
+   "name": "fig-boy-red",
+   "master": "generated/fig-boy-red",
+   "ratio": "985:1000",
+   "width": 984,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A boy running with an armful of skewers, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-fish",
+   "master": "generated/fig-fish",
+   "ratio": "1514:1301",
+   "width": 1514,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man with a basket of fish on each end of a pole, painted in black on clay"
+  },
+  {
+   "name": "fig-fish-red",
+   "master": "generated/fig-fish-red",
+   "ratio": "1514:1301",
+   "width": 1514,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man with a basket of fish on each end of a pole, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-oven",
+   "master": "generated/fig-oven",
+   "ratio": "1811:1236",
+   "width": 1810,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A baker sliding a pan into a domed oven, painted in black on clay"
+  },
+  {
+   "name": "fig-oven-red",
+   "master": "generated/fig-oven-red",
+   "ratio": "1811:1236",
+   "width": 1810,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A baker sliding a pan into a domed oven, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-scribe",
+   "master": "generated/fig-scribe",
+   "ratio": "907:1302",
+   "width": 906,
+   "widths": [
+    500,
+    900
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A seated man writing on a tablet, painted in black on clay"
+  },
+  {
+   "name": "fig-scribe-red",
+   "master": "generated/fig-scribe-red",
+   "ratio": "907:1302",
+   "width": 906,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A seated man writing on a tablet, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-parcel",
+   "master": "generated/fig-parcel",
+   "ratio": "892:1433",
+   "width": 892,
+   "widths": [
+    500,
+    892
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman holding out a tied parcel, painted in black and cream on clay"
+  },
+  {
+   "name": "fig-parcel-red",
+   "master": "generated/fig-parcel-red",
+   "ratio": "892:1433",
+   "width": 892,
+   "widths": [
+    892
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman holding out a tied parcel, painted in black and cream on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-oil",
+   "master": "generated/fig-oil",
+   "ratio": "1022:1516",
+   "width": 1022,
+   "widths": [
+    500,
+    900,
+    1022
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man pouring oil from a jug held high, painted in black on clay"
+  },
+  {
+   "name": "fig-oil-red",
+   "master": "generated/fig-oil-red",
+   "ratio": "1022:1516",
+   "width": 1022,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man pouring oil from a jug held high, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-dough",
+   "master": "generated/fig-dough",
+   "ratio": "1460:1381",
+   "width": 1460,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman dropping dough into a cauldron while a boy steals from a bowl behind her, painted in black and cream on clay"
+  },
+  {
+   "name": "fig-dough-red",
+   "master": "generated/fig-dough-red",
+   "ratio": "1460:1381",
+   "width": 1460,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A woman dropping dough into a cauldron while a boy steals from a bowl behind her, painted in black and cream on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-rider",
+   "master": "generated/fig-rider",
+   "ratio": "1762:1342",
+   "width": 1762,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A rider on a galloping donkey, parcels flying, painted in black on clay"
+  },
+  {
+   "name": "fig-rider-red",
+   "master": "generated/fig-rider-red",
+   "ratio": "1762:1342",
+   "width": 1762,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A rider on a galloping donkey, parcels flying, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "fig-diner",
+   "master": "generated/fig-diner",
+   "ratio": "2117:1490",
+   "width": 2116,
+   "widths": [
+    500,
+    900,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man on a couch lifting a wide cup above a full table, a dog below, painted in black on clay"
+  },
+  {
+   "name": "fig-diner-red",
+   "master": "generated/fig-diner-red",
+   "ratio": "2117:1490",
+   "width": 2116,
+   "widths": [
+    900
+   ],
+   "alpha": true,
+   "pad": 0,
+   "alt": "A man on a couch lifting a wide cup above a full table, a dog below, painted in black on clay (mask for black ground)"
+  },
+  {
+   "name": "noon",
+   "master": "generated/noon",
+   "ratio": "2688:1152",
+   "width": 2688,
+   "widths": [
+    800,
+    1200,
+    1800,
+    2688
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Three pork souvlaki skewers across a grilled pita on sunlit limestone, half a lemon beside them"
+  },
+  {
+   "name": "noon-tall",
+   "master": "generated/noon-tall",
+   "ratio": "3:4",
+   "width": 1744,
+   "widths": [
+    480,
+    860,
+    1290,
+    1744
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Pork souvlaki skewers across a grilled pita on sunlit limestone, half a lemon beside them"
+  },
+  {
+   "name": "table",
+   "master": "generated/spreads-cream",
+   "ratio": "2:1",
+   "width": 2688,
+   "widths": [
+    800,
+    1200,
+    1800,
+    2688
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Five bowls of spreads on sunlit limestone from above, torn warm pita between them"
+  },
+  {
+   "name": "spreads",
+   "master": "generated/spreads-cream",
+   "ratio": "4:3",
+   "width": 1960,
+   "widths": [
+    480,
+    960,
+    1440,
+    1960
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Five bowls of spreads and torn grilled pita on limestone"
+  },
+  {
+   "name": "cup",
+   "master": "generated/cup",
+   "ratio": "3:2",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A wide black drinking cup from above, a goat with its head in a bowl of salad painted in the middle"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "16:9",
+   "width": 2688,
+   "widths": [
+    480,
+    960,
+    1600,
+    2688
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "The dining room before opening: wooden tables with brown paper, the charcoal grill behind a low counter, sun on the tiles"
+  },
+  {
+   "name": "pork-souvlaki",
+   "master": "generated/pork-souvlaki",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two charred pork skewers with a folded grilled pita and half a lemon on a black plate"
+  },
+  {
+   "name": "pork-gyro",
+   "master": "generated/pork-gyro",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Shaved pork, tomato, onion, fries and tzatziki in a grilled pita wrapped in brown paper"
+  },
+  {
+   "name": "mixed-grill",
+   "master": "generated/mixed-grill",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A platter of pork and chicken skewers, lamb chops, sausage, fries, pita and tzatziki"
+  },
+  {
+   "name": "octopus",
+   "master": "generated/octopus",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A charred octopus arm curled on yellow split pea purée"
+  },
+  {
+   "name": "horiatiki",
+   "master": "generated/horiatiki",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Tomato, cucumber, green pepper, red onion and olives under a slab of feta"
+  },
+  {
+   "name": "moussaka",
+   "master": "generated/moussaka",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A square of moussaka, browned on top, its layers showing"
+  },
+  {
+   "name": "branzino",
+   "master": "generated/branzino",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A whole grilled branzino with half a lemon on a long black dish"
+  },
+  {
+   "name": "lamb-chops",
+   "master": "generated/lamb-chops",
+   "ratio": "4:3",
+   "width": 2336,
+   "widths": [
+    480,
+    960,
+    1440,
+    2336
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Five charred lamb chops with a grilled lemon on a terracotta plate"
+  },
+  {
+   "name": "chicken-souvlaki",
+   "master": "generated/chicken-souvlaki",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two chicken skewers with tzatziki and lemon on a terracotta plate"
+  },
+  {
+   "name": "talagani",
+   "master": "generated/talagani",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Grilled slices of white cheese with blistered peppers"
+  },
+  {
+   "name": "saganaki",
+   "master": "generated/saganaki",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A gold crust of fried cheese in a small iron pan, one corner pulled away"
+  },
+  {
+   "name": "shrimp-saganaki",
+   "master": "generated/shrimp-saganaki",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Head-on shrimp in tomato with melting feta in a two-handled pan"
+  },
+  {
+   "name": "gigantes",
+   "master": "generated/gigantes",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Giant beans in tomato in a clay dish"
+  },
+  {
+   "name": "dolmades",
+   "master": "generated/dolmades",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Stuffed vine leaves with a slice of lemon"
+  },
+  {
+   "name": "keftedes",
+   "master": "generated/keftedes",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Dark crisp meatballs with mint and lemon"
+  },
+  {
+   "name": "spanakopita",
+   "master": "generated/spanakopita",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A square of spinach and feta pie with shattered pastry"
+  },
+  {
+   "name": "pastitsio",
+   "master": "generated/pastitsio",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A square of pastitsio, the pasta tubes showing under thick béchamel"
+  },
+  {
+   "name": "maroulosalata",
+   "master": "generated/maroulosalata",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Finely cut romaine with scallion and dill in a clay bowl"
+  },
+  {
+   "name": "dakos",
+   "master": "generated/dakos",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A barley rusk under grated tomato, white cheese and capers"
+  },
+  {
+   "name": "kleftiko",
+   "master": "generated/kleftiko",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Lamb shoulder falling off the bone with potatoes in opened baking paper"
+  },
+  {
+   "name": "gemista",
+   "master": "generated/gemista",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two tomatoes and a pepper stuffed with rice, potatoes around them"
+  },
+  {
+   "name": "swordfish",
+   "master": "generated/swordfish",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two swordfish skewers with onion and green pepper"
+  },
+  {
+   "name": "sardines",
+   "master": "generated/sardines",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Six grilled sardines in a row with coarse salt and lemon"
+  },
+  {
+   "name": "lemon-potatoes",
+   "master": "generated/lemon-potatoes",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Roast potato wedges in lemon and oil"
+  },
+  {
+   "name": "galaktoboureko",
+   "master": "generated/galaktoboureko",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A square of semolina custard in crisp pastry, syrup around it"
+  },
+  {
+   "name": "loukoumades",
+   "master": "generated/loukoumades",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Fried dough balls with honey, walnuts and cinnamon"
+  },
+  {
+   "name": "baklava",
+   "master": "generated/baklava",
+   "ratio": "1:1",
+   "width": 1344,
+   "widths": [
+    480,
+    960,
+    1344
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two diamonds of walnut baklava in syrup"
+  },
+  {
+   "name": "tzatziki",
+   "master": "generated/tzatziki",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A bowl of tzatziki with cucumber and oil"
+  },
+  {
+   "name": "tirokafteri",
+   "master": "generated/tirokafteri",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A bowl of whipped feta with roasted red pepper"
+  },
+  {
+   "name": "melitzanosalata",
+   "master": "generated/melitzanosalata",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A bowl of chopped burned eggplant with parsley"
+  },
+  {
+   "name": "taramosalata",
+   "master": "generated/taramosalata",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A bowl of cream-coloured cod roe spread with a black olive"
+  },
+  {
+   "name": "fava",
+   "master": "generated/fava",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A bowl of yellow split pea purée with capers and red onion"
+  },
+  {
+   "name": "yogurt",
+   "master": "generated/yogurt",
+   "ratio": "1:1",
+   "width": 896,
+   "widths": [
+    480,
+    896
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Thick yogurt with honey and walnuts"
+  },
+  {
+   "name": "share",
+   "master": "generated/share",
+   "ratio": "1200:630",
+   "width": 1200,
+   "widths": [
+    600
+   ],
+   "avif": false,
+   "position": "centre",
+   "alt": "Black figures painted on orange clay: a boy with skewers, a cook at his grill, a goat reaching for the salad and a man swinging an octopus, under the words Everyone here is making dinner except the goat"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "cook": {
+  "path": "photos/fig-cook.png",
+  "mask": "photos/fig-cook-red.900w.webp",
+  "w": 0.9905,
+  "h": 0.8994,
+  "foot": 0
+ },
+ "goat": {
+  "path": "photos/fig-goat.png",
+  "mask": "photos/fig-goat-red.900w.webp",
+  "w": 1.1563,
+  "h": 0.7316,
+  "foot": 0
+ },
+ "octopus": {
+  "path": "photos/fig-octopus.png",
+  "mask": "photos/fig-octopus-red.900w.webp",
+  "w": 0.8449,
+  "h": 0.9665,
+  "foot": 0
+ },
+ "bread": {
+  "path": "photos/fig-bread.png",
+  "mask": "photos/fig-bread-red.686w.webp",
+  "w": 0.4348,
+  "h": 0.9373,
+  "foot": 0
+ },
+ "boy": {
+  "path": "photos/fig-boy.png",
+  "mask": "photos/fig-boy-red.900w.webp",
+  "w": 0.6234,
+  "h": 0.6329,
+  "foot": 0
+ },
+ "fish": {
+  "path": "photos/fig-fish.png",
+  "mask": "photos/fig-fish-red.900w.webp",
+  "w": 0.9582,
+  "h": 0.8234,
+  "foot": 0
+ },
+ "oven": {
+  "path": "photos/fig-oven.png",
+  "mask": "photos/fig-oven-red.900w.webp",
+  "w": 1.1462,
+  "h": 0.7823,
+  "foot": 0
+ },
+ "scribe": {
+  "path": "photos/fig-scribe.png",
+  "mask": "photos/fig-scribe-red.900w.webp",
+  "w": 0.5741,
+  "h": 0.8241,
+  "foot": 0
+ },
+ "parcel": {
+  "path": "photos/fig-parcel.png",
+  "mask": "photos/fig-parcel-red.892w.webp",
+  "w": 0.5646,
+  "h": 0.907,
+  "foot": 0
+ },
+ "oil": {
+  "path": "photos/fig-oil.png",
+  "mask": "photos/fig-oil-red.900w.webp",
+  "w": 0.6468,
+  "h": 0.9595,
+  "foot": 0
+ },
+ "dough": {
+  "path": "photos/fig-dough.png",
+  "mask": "photos/fig-dough-red.900w.webp",
+  "w": 0.9241,
+  "h": 0.8741,
+  "foot": 0
+ },
+ "rider": {
+  "path": "photos/fig-rider.png",
+  "mask": "photos/fig-rider-red.900w.webp",
+  "w": 1.1152,
+  "h": 0.8494,
+  "foot": 0.0184
+ },
+ "diner": {
+  "path": "photos/fig-diner.png",
+  "mask": "photos/fig-diner-red.900w.webp",
+  "w": 1.3399,
+  "h": 0.943,
+  "foot": 0
+ }
+}

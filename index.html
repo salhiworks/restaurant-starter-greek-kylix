@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Kylix — souvlaki, meze and spreads in Baltimore</title>
+    <meta name="description" content="Greek kitchen in Baltimore: souvlaki off the charcoal, spreads with warm pita, grilled octopus, moussaka and loukoumades. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#17110e">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kylix">
+    <meta property="og:title" content="Kylix — a Greek kitchen in Baltimore">
+    <meta property="og:description" content="Everyone here is making dinner except the goat. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Black painted figures on clay: a cook at a charcoal grill, and a goat eyeing a bowl of salad">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The first painted figure is the largest picture above the fold: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" imagesrcset="/photos/fig-cook.500w.avif 500w, /photos/fig-cook.900w.avif 900w, /photos/fig-cook.1400w.avif 1400w" imagesizes="(max-width: 700px) 480px, 700px" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Kylix",
+        "servesCuisine": ["Greek"],
+        "telephone": "+1-410-555-0147",
+        "email": "hello@kylix.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "512 South Halvard Street",
+          "addressLocality": "Baltimore",
+          "addressRegion": "MD",
+          "postalCode": "21224",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
