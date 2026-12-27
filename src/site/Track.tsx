@@ -7,7 +7,7 @@ import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react'
 import { client, isSimulated } from '../lib/engine';
 import type { FigureKey } from '../lib/figures';
 import { money, phone, timeIn } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { Figure } from './Art';
 import { Sums, Written } from './Checkout';
@@ -27,7 +27,8 @@ const WHY: Record<OrderReason, string> = { sold_out: 'Something in it had sold o
 /** The secret of an order is in the address after #t=, so it never reaches a server. */
 function useToken() {
   const [t, setT] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => setT(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); window.addEventListener('popstate', on); return () => { window.removeEventListener('hashchange', on); window.removeEventListener('popstate', on); }; }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => setT(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return t;
 }
 export const OrderPlaced = () => <Follow placed />;
